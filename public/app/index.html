@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-en-doctitle="Repair a file – Vault Repair Lab" data-it-doctitle="Ripara un file – Vault Repair Lab">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repair a file – Vault Repair Lab</title>
+<meta name="description" content="Repair damaged videos, photos, documents and archives in your browser, for free and without uploading them.">
+<link rel="canonical" href="https://repair-lab.vaultsemplice.com/app/">
+<meta property="og:title" content="Repair a file – Vault Repair Lab">
+<meta property="og:description" content="Repair damaged videos, photos, documents and archives in your browser, for free and without uploading them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://repair-lab.vaultsemplice.com/app/">
+<meta property="og:image" content="https://repair-lab.vaultsemplice.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<script>!function(d){var p={};try{p=JSON.parse(localStorage.getItem('vs-site-prefs')||'{}')}catch(e){}var t=p.theme||'light';if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;var l=p.lang||'en';d.dataset.lang=l;d.lang=l}(document.documentElement)</script>
+<link rel="stylesheet" href="/vs-kit.css?v=1">
+<link rel="stylesheet" href="/repair.css?v=1">
+<link rel="stylesheet" href="/app/app.css?v=1">
+</head>
+<body class="app">
+<header class="vs-top"><div class="vs-top__in">
+  <a class="vs-brand" href="/"><img class="vs-brand__mark" src="/logo.svg" alt="" width="36" height="36"><span>Vault Repair Lab</span></a>
+  <nav class="vs-nav" aria-label="Vault Repair Lab"><a href="/app/" aria-current="page"><span class="en">Repair</span><span class="it">Ripara</span></a><a href="/guide/"><span class="en">Guide</span><span class="it">Guida</span></a><a href="/privacy/"><span class="en">Privacy</span><span class="it">Privacy</span></a></nav>
+  <div class="vs-top__actions">
+    <label class="vs-pref"><select data-vs-theme></select></label>
+    <label class="vs-pref"><select data-vs-lang><option value="en">English</option><option value="it">Italiano</option></select></label>
+    <button class="vs-menu-btn" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main class="lab">
+  <h1 class="sr">Vault Repair Lab</h1>
+  <section class="start" id="start"><div class="vs-wrap">
+    <label class="drop" for="file"><i data-ic="file-arrow-up"></i><b><span class="en">Drop the damaged files here</span><span class="it">Trascina qui i file rovinati</span></b><span><span class="en">or click to choose: videos, photos, documents, archives. More than one is fine, folders too.</span><span class="it">oppure clicca per sceglierli: video, foto, documenti, archivi. Vanno bene anche più file, o una cartella.</span></span><small><i data-ic="laptop"></i><span class="en">They stay on your device</span><span class="it">Restano sul tuo dispositivo</span></small></label>
+    <div class="start__s"><p><span class="en"><b>A video that does not open?</b> Drop here also a healthy one made with the same phone or camera: it often makes the difference.</span><span class="it"><b>Un video che non si apre?</b> Metti qui anche uno sano fatto con lo stesso telefono o fotocamera: spesso fa la differenza.</span></p></div>
+    <div class="start__s"><p><span class="en"><b>Nothing at hand?</b> Try with a damaged photo and a Word document cut off in the middle.</span><span class="it"><b>Non hai un file sottomano?</b> Prova con una foto rovinata e un documento Word interrotto a metà.</span></p><button type="button" class="btn" data-do="sample"><i data-ic="flask"></i><span><span class="en">Open the samples</span><span class="it">Apri gli esempi</span></span></button></div>
+    <div class="offm"><span><i data-ic="plug-circle-xmark"></i><span><b><span class="en">Offline mode</span><span class="it">Modalità offline</span></b><small data-off-s></small></span></span><button type="button" class="sw" role="switch" aria-checked="false" data-do="offline" data-off data-en-aria-label="Offline mode" data-it-aria-label="Modalità offline"></button></div>
+    <p class="start__foot"><span class="en">Nothing is saved here: when you close the page the files disappear. <a href="/privacy/">Privacy</a>, <a href="/guide/">guide</a>.</span><span class="it">Qui non viene salvato niente: quando chiudi la pagina i file spariscono. <a href="/privacy/">Privacy</a>, <a href="/guide/">guida</a>.</span></p>
+  </div></section>
+  <section class="work" id="work" hidden><aside class="side"><div class="side__t"><b id="count"></b><button type="button" class="btn btn--sm" data-do="add"><i data-ic="plus"></i><span><span class="en">Add</span><span class="it">Aggiungi</span></span></button><button type="button" class="ib" data-do="clear" data-en-aria-label="Empty the list" data-it-aria-label="Svuota l’elenco" data-en-title="Empty the list" data-it-title="Svuota l’elenco"><i data-ic="trash"></i></button></div><ul class="list" id="list"></ul><div class="side__b"><button type="button" class="btn btn--primary wide" id="all" data-do="all"><i data-ic="download"></i><span></span></button><button type="button" class="btn wide" id="rep" data-do="rep"><i data-ic="file-lines"></i><span><span class="en">Report</span><span class="it">Rapporto</span></span></button><div class="offm"><span><i data-ic="plug-circle-xmark"></i><span><b><span class="en">Offline mode</span><span class="it">Modalità offline</span></b><small data-off-s></small></span></span><button type="button" class="sw" role="switch" aria-checked="false" data-do="offline" data-off data-en-aria-label="Offline mode" data-it-aria-label="Modalità offline"></button></div></div></aside><div class="main" id="main"></div></section>
+  <input type="file" id="file" class="sr" multiple tabindex="-1" data-en-aria-label="Files to repair" data-it-aria-label="File da riparare"><input type="file" id="ref" class="sr" tabindex="-1" data-en-aria-label="Healthy file" data-it-aria-label="File sano">
+</main>
+<div class="over-d"><i data-ic="file-arrow-up"></i><b><span class="en">Drop to repair</span><span class="it">Lascia per riparare</span></b></div><div id="toast" class="toast" role="status" hidden></div>
+<dialog id="dlg" aria-labelledby="dlg-t"><header><h2 id="dlg-t"></h2><button type="button" class="ib" id="dlg-x" data-en-aria-label="Close" data-it-aria-label="Chiudi"><i data-ic="xmark"></i></button></header><form id="dlg-f"><div class="dlg__b" id="dlg-b"></div><footer><button type="submit" class="btn btn--primary" id="dlg-go"></button></footer></form></dialog>
+<script src="/icons.js?v=1"></script>
+<script src="/vs-kit.js?v=1"></script>
+<script type="module" src="/app/app.js?v=1"></script>
+</body>
+</html>

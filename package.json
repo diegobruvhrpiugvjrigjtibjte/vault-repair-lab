@@ -1,0 +1,17 @@
+{
+  "name": "vault-repair-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Repairs damaged videos, photos, documents and archives in the browser, without uploading them.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "check": "node scripts/check.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

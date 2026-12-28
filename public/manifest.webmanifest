@@ -1,0 +1,1 @@
+{ "name": "Vault Repair Lab", "short_name": "Repair Lab", "id": "/app/", "start_url": "/app/", "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f5eff", "icons": [{ "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" }] }

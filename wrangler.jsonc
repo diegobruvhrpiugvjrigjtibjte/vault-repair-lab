@@ -1,0 +1,9 @@
+{
+  // Static site served as a Cloudflare Worker with static assets: no server code.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "vault-repair-lab",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
