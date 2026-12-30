@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-12-30
+
+- Encryption updated to the engine of Vault Semplice 4.4.1: stricter checks on altered `.vault` files. Files made with earlier versions still open.
+
 ## 1.0.0 — 2026-12-28
 
 First version.
